@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="swBg" x1="0" y1="0" x2="960" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#061024"/>
+      <stop offset="55%" stop-color="#0A1938"/>
+      <stop offset="100%" stop-color="#071B2E"/>
+    </linearGradient>
+    <radialGradient id="swGlow1" cx="0.2" cy="0.2" r="0.55">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="swGlow2" cx="0.85" cy="0.8" r="0.5">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="swAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="600" fill="url(#swBg)"/>
+  <rect width="960" height="600" fill="url(#swGlow1)"/>
+  <rect width="960" height="600" fill="url(#swGlow2)"/>
+
+  <!-- Browser Window Mockup (Abstract UI Concept) -->
+  <rect x="64" y="48" width="832" height="504" rx="20" fill="#0B1630" fill-opacity="0.92" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.5"/>
+  <!-- Top bar -->
+  <rect x="64" y="48" width="832" height="44" rx="20" fill="#0F1F40"/>
+  <rect x="64" y="72" width="832" height="20" fill="#0F1F40"/>
+  <line x1="64" y1="92" x2="896" y2="92" stroke="#94A3B8" stroke-opacity="0.16"/>
+  <circle cx="94" cy="70" r="6" fill="#F87171" fill-opacity="0.8"/>
+  <circle cx="114" cy="70" r="6" fill="#FBBF24" fill-opacity="0.8"/>
+  <circle cx="134" cy="70" r="6" fill="#34D399" fill-opacity="0.8"/>
+  <rect x="280" y="60" width="400" height="20" rx="10" fill="#081226" stroke="#38BDF8" stroke-opacity="0.18"/>
+  <text x="480" y="74" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11" letter-spacing="0.3">Smart Waste Management System — Interface Preview</text>
+
+  <!-- Sidebar -->
+  <rect x="64" y="92" width="186" height="460" fill="#091329" fill-opacity="0.7"/>
+  <line x1="250" y1="92" x2="250" y2="552" stroke="#94A3B8" stroke-opacity="0.14"/>
+  <rect x="86" y="118" width="32" height="32" rx="9" fill="url(#swAccent)" fill-opacity="0.22" stroke="#22D3EE" stroke-opacity="0.5"/>
+  <path d="M96 135L102 127L108 135M98 135H106L104 142H100L98 135Z" stroke="#22D3EE" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="128" y="132" fill="#F1F5F9" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">EcoTrack</text>
+  <text x="128" y="146" fill="#64748B" font-family="Inter, sans-serif" font-size="10">Admin Portal</text>
+
+  <!-- Nav items -->
+  <rect x="84" y="176" width="146" height="34" rx="9" fill="#0EA5E9" fill-opacity="0.16" stroke="#22D3EE" stroke-opacity="0.32"/>
+  <text x="102" y="197" fill="#E0F2FE" font-family="Inter, sans-serif" font-size="12" font-weight="600">Pickup Requests</text>
+  <text x="102" y="236" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Request Tracking</text>
+  <text x="102" y="272" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Complaints</text>
+  <text x="102" y="308" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Email Alerts</text>
+  <text x="102" y="344" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Feedback</text>
+  <text x="102" y="380" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Oracle 19c DB</text>
+
+  <!-- Tech badge in sidebar bottom -->
+  <rect x="84" y="486" width="146" height="44" rx="10" fill="#0F1F40" stroke="#3B82F6" stroke-opacity="0.25"/>
+  <text x="98" y="505" fill="#7DD3FC" font-family="Inter, sans-serif" font-size="10" font-weight="600">CORE STACK</text>
+  <text x="98" y="520" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="10">PHP • Oracle 19c • JS</text>
+
+  <!-- Main Workspace -->
+  <text x="278" y="132" fill="#F8FAFC" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="700">Collection Operations Overview</text>
+  <text x="278" y="152" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Request intake, status tracking, complaints &amp; automated notifications</text>
+
+  <!-- 3 Module Cards (no fake numeric metrics) -->
+  <rect x="278" y="176" width="186" height="92" rx="14" fill="#0F1F40" stroke="#22D3EE" stroke-opacity="0.28"/>
+  <rect x="296" y="194" width="32" height="32" rx="8" fill="#06B6D4" fill-opacity="0.18"/>
+  <path d="M306 210L311 215L320 205" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="296" y="246" fill="#E2E8F0" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Pickup Requests</text>
+  <text x="296" y="261" fill="#64748B" font-family="Inter, sans-serif" font-size="10">User scheduling module</text>
+
+  <rect x="480" y="176" width="186" height="92" rx="14" fill="#0F1F40" stroke="#3B82F6" stroke-opacity="0.28"/>
+  <rect x="498" y="194" width="32" height="32" rx="8" fill="#3B82F6" fill-opacity="0.18"/>
+  <circle cx="514" cy="210" r="7" stroke="#60A5FA" stroke-width="2"/>
+  <circle cx="514" cy="210" r="2.2" fill="#60A5FA"/>
+  <text x="498" y="246" fill="#E2E8F0" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Live Status Tracker</text>
+  <text x="498" y="261" fill="#64748B" font-family="Inter, sans-serif" font-size="10">Step-by-step progress</text>
+
+  <rect x="682" y="176" width="186" height="92" rx="14" fill="#0F1F40" stroke="#8B5CF6" stroke-opacity="0.28"/>
+  <rect x="700" y="194" width="32" height="32" rx="8" fill="#8B5CF6" fill-opacity="0.18"/>
+  <path d="M708 206H724V216H714L708 220V206Z" stroke="#A78BFA" stroke-width="1.8" stroke-linejoin="round"/>
+  <text x="700" y="246" fill="#E2E8F0" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Email &amp; Feedback</text>
+  <text x="700" y="261" fill="#64748B" font-family="Inter, sans-serif" font-size="10">Complaints &amp; alerts</text>
+
+  <!-- Abstract Workflow Table Card -->
+  <rect x="278" y="290" width="590" height="240" rx="14" fill="#0F1F40" fill-opacity="0.85" stroke="#94A3B8" stroke-opacity="0.18"/>
+  <text x="302" y="320" fill="#E2E8F0" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Request &amp; Complaint Management Workflow</text>
+  <line x1="278" y1="336" x2="868" y2="336" stroke="#94A3B8" stroke-opacity="0.12"/>
+
+  <!-- Column headers -->
+  <text x="302" y="362" fill="#64748B" font-family="Inter, sans-serif" font-size="10" font-weight="600">MODULE</text>
+  <text x="510" y="362" fill="#64748B" font-family="Inter, sans-serif" font-size="10" font-weight="600">ACTION</text>
+  <text x="735" y="362" fill="#64748B" font-family="Inter, sans-serif" font-size="10" font-weight="600">STATE</text>
+
+  <!-- Rows -->
+  <rect x="294" y="376" width="558" height="34" rx="8" fill="#0B1630"/>
+  <text x="306" y="397" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">Garbage Pickup Request</text>
+  <text x="510" y="397" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Stored in Oracle 19c</text>
+  <rect x="730" y="383" width="96" height="20" rx="10" fill="#06B6D4" fill-opacity="0.18"/>
+  <text x="778" y="397" text-anchor="middle" fill="#67E8F9" font-family="Inter, sans-serif" font-size="10" font-weight="600">Scheduled</text>
+
+  <rect x="294" y="420" width="558" height="34" rx="8" fill="#0B1630"/>
+  <text x="306" y="441" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">Complaint Submission</text>
+  <text x="510" y="441" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Admin Dashboard Review</text>
+  <rect x="730" y="427" width="96" height="20" rx="10" fill="#3B82F6" fill-opacity="0.2"/>
+  <text x="778" y="441" text-anchor="middle" fill="#93C5FD" font-family="Inter, sans-serif" font-size="10" font-weight="600">Tracked</text>
+
+  <rect x="294" y="464" width="558" height="34" rx="8" fill="#0B1630"/>
+  <text x="306" y="485" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="12">Notification Dispatch</text>
+  <text x="510" y="485" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Status Update Email</text>
+  <rect x="730" y="471" width="96" height="20" rx="10" fill="#8B5CF6" fill-opacity="0.2"/>
+  <text x="778" y="485" text-anchor="middle" fill="#C4B5FD" font-family="Inter, sans-serif" font-size="10" font-weight="600">Notified</text>
+
+  <!-- Subtle corner stamp -->
+  <text x="868" y="576" text-anchor="end" fill="#64748B" font-family="Inter, sans-serif" font-size="11">Conceptual UI preview — replace with live screenshot in public/projects/</text>
+</svg>

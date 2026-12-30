@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="swBg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050B1C"/>
+      <stop offset="55%" stop-color="#091731"/>
+      <stop offset="100%" stop-color="#061D2C"/>
+    </linearGradient>
+    <radialGradient id="swG1" cx="0.18" cy="0.24" r="0.55">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="swG2" cx="0.86" cy="0.78" r="0.5">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#swBg)"/>
+  <rect width="1200" height="750" fill="url(#swG1)"/>
+  <rect width="1200" height="750" fill="url(#swG2)"/>
+
+  <rect x="0" y="0" width="236" height="750" fill="#061024" fill-opacity="0.86"/>
+  <line x1="236" y1="0" x2="236" y2="750" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="28" y="34" width="38" height="38" rx="11" fill="#22D3EE" fill-opacity="0.2" stroke="#22D3EE" stroke-opacity="0.55"/>
+  <path d="M40 53L47 44L54 53M42 53H52L50 61H44L42 53Z" stroke="#67E8F9" stroke-width="2" stroke-linejoin="round"/>
+  <text x="78" y="51" fill="#F8FAFC" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="700">SmartWaste</text>
+  <text x="78" y="68" fill="#67E8F9" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600">ADMIN PORTAL</text>
+
+  <rect x="24" y="116" width="188" height="44" rx="12" fill="#22D3EE" fill-opacity="0.16" stroke="#22D3EE" stroke-opacity="0.34"/>
+  <text x="44" y="143" fill="#F8FAFC" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="600">Pickup Requests</text>
+  <text x="44" y="192" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="14">Complaints</text>
+  <text x="44" y="238" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="14">Status Tracking</text>
+  <text x="44" y="284" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="14">Email Notifications</text>
+  <text x="44" y="330" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="14">Feedback Panel</text>
+
+  <rect x="24" y="652" width="188" height="64" rx="14" fill="#0B1934" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="40" y="678" fill="#67E8F9" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="700" letter-spacing="0.8">BACKEND STACK</text>
+  <text x="40" y="698" fill="#E2E8F0" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600">PHP • Oracle 19c</text>
+
+  <text x="278" y="62" fill="#F8FAFC" font-family="Space Grotesk, sans-serif" font-size="26" font-weight="700">Collection Operations Console</text>
+  <text x="278" y="88" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="14">Illustrative preview • Pickup requests, complaints &amp; notification workflow</text>
+
+  <rect x="278" y="128" width="276" height="148" rx="20" fill="#0C1B38" stroke="#22D3EE" stroke-opacity="0.28"/>
+  <text x="308" y="176" fill="#67E8F9" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700">WORKFLOW 01</text>
+  <text x="308" y="212" fill="#F8FAFC" font-family="Space Grotesk, sans-serif" font-size="21" font-weight="700">Pickup Requests</text>
+  <text x="308" y="242" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Schedule garbage collection</text>
+
+  <rect x="580" y="128" width="276" height="148" rx="20" fill="#0C1B38" stroke="#6366F1" stroke-opacity="0.28"/>
+  <text x="610" y="176" fill="#818CF8" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700">WORKFLOW 02</text>
+  <text x="610" y="212" fill="#F8FAFC" font-family="Space Grotesk, sans-serif" font-size="21" font-weight="700">Status Tracking</text>
+  <text x="610" y="242" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Live request progress states</text>
+
+  <rect x="882" y="128" width="278" height="148" rx="20" fill="#0C1B38" stroke="#8B5CF6" stroke-opacity="0.28"/>
+  <text x="912" y="176" fill="#A78BFA" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700">WORKFLOW 03</text>
+  <text x="912" y="212" fill="#F8FAFC" font-family="Space Grotesk, sans-serif" font-size="21" font-weight="700">Email Alerts</text>
+  <text x="912" y="242" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Automated user notifications</text>
+
+  <rect x="278" y="308" width="882" height="404" rx="22" fill="#0C1B38" fill-opacity="0.88" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <text x="312" y="354" fill="#F8FAFC" font-family="Space Grotesk, sans-serif" font-size="18" font-weight="700">Admin Request &amp; Complaint Management</text>
+  <line x1="278" y1="378" x2="1160" y2="378" stroke="#FFFFFF" stroke-opacity="0.08"/>
+
+  <text x="312" y="418" fill="#64748B" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">MODULE</text>
+  <text x="610" y="418" fill="#64748B" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">DATA LAYER</text>
+  <text x="972" y="418" fill="#64748B" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">STATUS</text>
+
+  <rect x="302" y="440" width="834" height="62" rx="14" fill="#08132B"/>
+  <text x="326" y="476" fill="#F8FAFC" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="500">Resident Pickup Request Intake</text>
+  <text x="610" y="476" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="14">Oracle 19c Relational Schema</text>
+  <rect x="962" y="456" width="144" height="30" rx="15" fill="#22D3EE" fill-opacity="0.18"/>
+  <text x="1034" y="476" text-anchor="middle" fill="#67E8F9" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600">Scheduled</text>
+
+  <rect x="302" y="520" width="834" height="62" rx="14" fill="#08132B"/>
+  <text x="326" y="556" fill="#F8FAFC" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="500">Complaint Management Queue</text>
+  <text x="610" y="556" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="14">PHP Server-Side Workflow</text>
+  <rect x="962" y="536" width="144" height="30" rx="15" fill="#6366F1" fill-opacity="0.22"/>
+  <text x="1034" y="556" text-anchor="middle" fill="#C7D2FE" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600">In Review</text>
+
+  <rect x="302" y="600" width="834" height="62" rx="14" fill="#08132B"/>
+  <text x="326" y="636" fill="#F8FAFC" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="500">Feedback &amp; Resolution Dispatch</text>
+  <text x="610" y="636" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="14">Email Notification Module</text>
+  <rect x="962" y="616" width="144" height="30" rx="15" fill="#8B5CF6" fill-opacity="0.22"/>
+  <text x="1034" y="636" text-anchor="middle" fill="#DDD6FE" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600">Notified</text>
+</svg>

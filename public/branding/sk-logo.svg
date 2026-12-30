@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="skLuxSilver" x1="14" y1="12" x2="106" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="30%" stop-color="#DCE4F0"/>
+      <stop offset="64%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="skLuxIndigo" x1="16" y1="18" x2="104" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="38%" stop-color="#818CF8"/>
+      <stop offset="72%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <!-- Luxury interlocking S ribbon -->
+  <path d="M55 20H32L14 38L44 68L30 82H14L8 92H38L58 72L28 42L38 32H55L62 20H55Z" fill="url(#skLuxSilver)"/>
+  <!-- Indigo chamfer highlight inside S diagonal -->
+  <path d="M28 42L58 72L52 78L22 48L28 42Z" fill="url(#skLuxIndigo)"/>
+  <!-- Precision-cut K spine interlocked beside S -->
+  <path d="M66 20L76 14V100L66 106V20Z" fill="url(#skLuxSilver)"/>
+  <!-- K upper arm -->
+  <path d="M76 58L108 22H94L76 42.5V58Z" fill="url(#skLuxSilver)"/>
+  <!-- K lower leg with indigo reflection -->
+  <path d="M76 60L109 98H94L76 77V60Z" fill="url(#skLuxIndigo)"/>
+  <!-- Negative-space interlocking bridge -->
+  <path d="M54 57L64 47V61L54 71V57Z" fill="url(#skLuxIndigo)" fill-opacity="0.9"/>
+</svg>

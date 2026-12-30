@@ -1,0 +1,576 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #f7f9fc;
+    color: #0f172a;
+    transition: background-color 280ms ease, color 220ms ease;
+  }
+
+  html.dark {
+    background-color: #030508;
+    color: #f8fafc;
+  }
+
+  body {
+    overflow-x: clip;
+    transition: background-color 280ms ease, color 220ms ease;
+  }
+
+  section[id],
+  div[id] {
+    scroll-margin-top: 88px;
+  }
+}
+
+/* Fluid Typography System (Space Grotesk headings + Plus Jakarta Sans body) */
+h1,
+h2,
+h3,
+.font-display {
+  font-family: 'Space Grotesk', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.font-hero {
+  font-family: 'Sora', 'Space Grotesk', system-ui, sans-serif;
+}
+
+.type-hero-name {
+  font-size: clamp(36px, 9vw, 52px);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+
+@media (min-width: 1024px) {
+  .type-hero-name {
+    font-size: clamp(64px, 5.5vw, 100px);
+    line-height: 1.06;
+  }
+}
+
+/* Smooth animated gradient for "Khan" (#818CF8, #6366F1, #38BDF8) */
+@keyframes heroKhanFlow {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.hero-shahzad-depth {
+  background: linear-gradient(
+    110deg,
+    #f4f6fb 0%,
+    #f4f6fb 42%,
+    #ffffff 50%,
+    #e2e8f0 58%,
+    #f4f6fb 100%
+  );
+  background-size: 260% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 8px 20px rgba(3, 5, 8, 0.42));
+  animation: heroTextSheen 7s ease-in-out infinite;
+}
+
+html:not(.dark) .hero-shahzad-depth {
+  background: linear-gradient(
+    110deg,
+    #0f172a 0%,
+    #0f172a 42%,
+    #475569 50%,
+    #0f172a 58%,
+    #0f172a 100%
+  );
+  background-size: 260% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 6px 14px rgba(15, 23, 42, 0.12));
+}
+
+.hero-khan-gradient {
+  background: linear-gradient(
+    110deg,
+    #818cf8 0%,
+    #6366f1 36%,
+    #38bdf8 52%,
+    #e0f2fe 56%,
+    #818cf8 74%,
+    #6366f1 100%
+  );
+  background-size: 260% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 8px 20px rgba(99, 102, 241, 0.22));
+  animation: heroTextSheen 7s ease-in-out infinite;
+}
+
+html:not(.dark) .hero-khan-gradient {
+  background: linear-gradient(
+    110deg,
+    #6366f1 0%,
+    #4f46e5 40%,
+    #0284c7 58%,
+    #6366f1 100%
+  );
+  background-size: 260% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 6px 16px rgba(79, 70, 229, 0.16));
+}
+
+/* Soft cinematic light reflection moving strictly INSIDE the letterforms every 7s (zero box clipping) */
+@keyframes heroTextSheen {
+  0%,
+  55% {
+    background-position: 115% 50%;
+  }
+  90%,
+  100% {
+    background-position: -25% 50%;
+  }
+}
+
+.hero-name-sheen {
+  position: relative;
+  overflow: visible;
+}
+
+.type-section-title {
+  font-size: clamp(2rem, 3.6vw, 2.95rem);
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+
+.type-subheading {
+  font-size: clamp(1.3rem, 2.1vw, 2.05rem);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.type-body {
+  font-size: clamp(0.98rem, 1.05vw, 1.1rem);
+  line-height: 1.72;
+}
+
+.type-supporting {
+  font-size: clamp(0.86rem, 0.92vw, 0.94rem);
+  line-height: 1.6;
+}
+
+@layer components {
+  /* Minimal Linear/Vercel-inspired glass card surface */
+  .glass-card {
+    background: rgba(255, 255, 255, 0.84);
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 10px 28px -18px rgba(15, 23, 42, 0.12),
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.9);
+  }
+
+  .dark .glass-card {
+    background: rgba(13, 17, 28, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.075);
+    box-shadow: 0 14px 36px -22px rgba(0, 0, 0, 0.78),
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.06);
+  }
+
+  /* Compact dark frosted glass navigation (~68px desktop) */
+  .glass-navbar {
+    position: relative;
+    background: rgba(255, 255, 255, 0.82);
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    backdrop-filter: blur(16px) saturate(140%);
+    -webkit-backdrop-filter: blur(16px) saturate(140%);
+    box-shadow: 0 8px 24px -16px rgba(15, 23, 42, 0.12);
+  }
+
+  .dark .glass-navbar {
+    background: rgba(7, 11, 20, 0.76);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 12px 32px -18px rgba(0, 0, 0, 0.72),
+      inset 0 -1px 0 0 rgba(255, 255, 255, 0.04);
+  }
+
+  /* Refined silver-to-blue gradient highlight for surname */
+  .text-highlight-grad {
+    background: linear-gradient(115deg, #1e293b 0%, #4f46e5 58%, #0284c7 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .dark .text-highlight-grad {
+    background: linear-gradient(115deg, #f8fafc 0%, #cbd5e1 44%, #6366f1 84%, #38bdf8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Refined metallic accent buttons */
+  .btn-primary {
+    @apply relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-xl px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigoX-400 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-obsidian-950;
+    background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%);
+    box-shadow: 0 10px 24px -12px rgba(99, 102, 241, 0.55),
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.22);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 28px -12px rgba(99, 102, 241, 0.65),
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.3);
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300/80 bg-white/75 px-5 py-2.5 text-sm font-semibold text-slate-800 backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-indigoX-500/40 hover:text-indigoX-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigoX-400 focus-visible:ring-offset-2 dark:border-white/[0.12] dark:bg-white/[0.04] dark:text-slate-100 dark:hover:border-skyX-400/45 dark:hover:text-skyX-300 dark:focus-visible:ring-offset-obsidian-950;
+  }
+
+  /* Subtle floating-label contact field */
+  .field-input {
+    @apply w-full rounded-xl border border-slate-300/75 bg-white/80 px-4 pb-2.5 pt-5 text-sm text-slate-900 outline-none transition-all duration-200 focus:border-indigoX-500/60 focus:ring-2 focus:ring-indigoX-500/15 dark:border-white/10 dark:bg-white/[0.03] dark:text-slate-100 dark:focus:border-skyX-400/55 dark:focus:ring-skyX-400/15;
+  }
+}
+
+/* Animated gradient border (subtle, restrained, GPU-friendly via @property) */
+@property --sk-border-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes skBorderRotate {
+  to {
+    --sk-border-angle: 360deg;
+  }
+}
+
+.gradient-border-animated {
+  position: relative;
+}
+
+.gradient-border-animated::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: conic-gradient(
+    from var(--sk-border-angle),
+    rgba(99, 102, 241, 0.14) 0deg,
+    rgba(99, 102, 241, 0.55) 75deg,
+    rgba(34, 211, 238, 0.45) 135deg,
+    rgba(124, 58, 237, 0.14) 210deg,
+    rgba(124, 58, 237, 0.45) 295deg,
+    rgba(99, 102, 241, 0.14) 360deg
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  animation: skBorderRotate 11s linear infinite;
+  opacity: 0.72;
+  transition: opacity 0.3s ease;
+}
+
+.gradient-border-animated:hover::before {
+  opacity: 1;
+}
+
+.gradient-border-gold::before {
+  background: conic-gradient(
+    from var(--sk-border-angle),
+    rgba(212, 180, 123, 0.12) 0deg,
+    rgba(229, 207, 160, 0.62) 80deg,
+    rgba(148, 163, 184, 0.42) 150deg,
+    rgba(212, 180, 123, 0.12) 230deg,
+    rgba(212, 180, 123, 0.5) 310deg,
+    rgba(212, 180, 123, 0.12) 360deg
+  );
+}
+
+.gradient-border-hover {
+  position: relative;
+}
+
+.gradient-border-hover::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: conic-gradient(
+    from var(--sk-border-angle),
+    rgba(99, 102, 241, 0.15) 0deg,
+    rgba(99, 102, 241, 0.6) 80deg,
+    rgba(34, 211, 238, 0.5) 150deg,
+    rgba(124, 58, 237, 0.18) 230deg,
+    rgba(124, 58, 237, 0.5) 305deg,
+    rgba(99, 102, 241, 0.15) 360deg
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.32s ease;
+  animation: skBorderRotate 9s linear infinite;
+}
+
+.gradient-border-hover:hover::before {
+  opacity: 0.9;
+}
+
+/* Hide native OS pointer ONLY on fine-pointer desktops when CustomCursor initializes successfully */
+@media (hover: hover) and (pointer: fine) {
+  html.sk-custom-cursor-active,
+  html.sk-custom-cursor-active *,
+  html.sk-custom-cursor-active *::before,
+  html.sk-custom-cursor-active *::after {
+    cursor: none !important;
+  }
+}
+
+/* Refined Compact Cursor Ring (50px default / 75px interactive — Always Above All Elements!) */
+.sk-ambient-ring {
+  --sk-c1: #6366f1;
+  --sk-c2: #38bdf8;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 50px;
+  height: 50px;
+  border-radius: 9999px;
+  pointer-events: none;
+  z-index: 2147483647;
+  opacity: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: transparent;
+  border: 1px solid color-mix(in srgb, var(--sk-c1) 42%, transparent);
+  box-shadow: 0 0 16px color-mix(in srgb, var(--sk-c2) 14%, transparent);
+  transition: width 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    height 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 200ms ease,
+    border-color 360ms ease,
+    box-shadow 360ms ease;
+  will-change: transform, width, height;
+}
+
+.sk-ambient-ring[data-interactive='true'] {
+  border-color: color-mix(in srgb, var(--sk-c2) 72%, transparent);
+  box-shadow: 0 0 20px color-mix(in srgb, var(--sk-c2) 24%, transparent);
+}
+
+.sk-ambient-ring-spin {
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1.5px;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    transparent 235deg,
+    var(--sk-c2) 300deg,
+    var(--sk-c1) 340deg,
+    transparent 360deg
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: skRingSpin 4.6s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes skRingSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.sk-ambient-ring-label {
+  position: absolute;
+  top: calc(100% + 7px);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 2px 8px;
+  border-radius: 9999px;
+  background: rgba(5, 7, 17, 0.72);
+  border: 1px solid color-mix(in srgb, var(--sk-c1) 42%, transparent);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f5f7ff;
+  white-space: nowrap;
+  pointer-events: none;
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+html:not(.dark) .sk-ambient-ring-label {
+  background: rgba(255, 255, 255, 0.82);
+  color: #0f172a;
+}
+
+/* Animated CSS fallback if WebGL is unavailable */
+@keyframes skCssAurora {
+  0%,
+  100% {
+    background-position: 0% 50%, 100% 30%, 50% 80%;
+  }
+  50% {
+    background-position: 100% 50%, 0% 70%, 50% 20%;
+  }
+}
+
+.sk-css-aurora-fallback {
+  background-color: #030508;
+  background-image:
+    radial-gradient(45% 45% at 8% 12%, rgba(99, 102, 241, 0.16), transparent 72%),
+    radial-gradient(48% 46% at 92% 88%, rgba(56, 189, 248, 0.12), transparent 72%),
+    radial-gradient(38% 36% at 82% 20%, rgba(99, 102, 241, 0.10), transparent 70%);
+  background-size: 135% 135%;
+  animation: skCssAurora 18s ease-in-out infinite;
+}
+
+html:not(.dark) .sk-css-aurora-fallback {
+  background-color: #f7f9fc;
+  background-image:
+    radial-gradient(60% 55% at 25% 35%, rgba(37, 99, 235, 0.16), transparent 70%),
+    radial-gradient(55% 55% at 75% 65%, rgba(124, 58, 237, 0.14), transparent 70%),
+    radial-gradient(45% 40% at 50% 85%, rgba(6, 182, 212, 0.16), transparent 70%);
+}
+
+/* Reduced motion override when user toggles motion off */
+html.reduce-motion .hero-shahzad-depth,
+html.reduce-motion .hero-khan-gradient,
+html.reduce-motion .aurora-a,
+html.reduce-motion .aurora-b,
+html.reduce-motion .sk-sheen,
+html.reduce-motion .sk-ambient-ring-spin,
+html.reduce-motion .gradient-border-animated::before,
+html.reduce-motion .gradient-border-hover::before {
+  animation: none !important;
+}
+
+/* Hidden horizontal scrollbar for draggable carousel */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Smooth lower edge fade exclusively for transparent cutout portraits */
+.portrait-fade-bottom {
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 84%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 84%, transparent 100%);
+}
+
+/* Subtle metallic sheen sweep for SK monogram */
+@keyframes skSheenSweep {
+  0% {
+    transform: translateX(-140%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-20deg);
+  }
+}
+
+.sk-sheen {
+  animation: skSheenSweep 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Restrained aurora drift */
+@keyframes auroraDrift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(3vw, 2vh, 0) scale(1.05);
+  }
+}
+
+.aurora-a {
+  animation: auroraDrift 26s ease-in-out infinite;
+}
+
+.aurora-b {
+  animation: auroraDrift 32s ease-in-out infinite reverse;
+}
+
+.pause-animations .aurora-a,
+.pause-animations .aurora-b {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-shahzad-depth,
+  .hero-khan-gradient,
+  .aurora-a,
+  .aurora-b,
+  .sk-sheen,
+  .gradient-border-animated::before,
+  .gradient-border-hover::before {
+    animation: none !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(99, 102, 241, 0.55);
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-resume,
+  #printable-resume * {
+    visibility: visible;
+  }
+  #printable-resume {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    background: #fff !important;
+    color: #0f172a !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 24px !important;
+  }
+}

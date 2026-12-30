@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="bpBg" x1="0" y1="0" x2="960" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07081C"/>
+      <stop offset="55%" stop-color="#0E1030"/>
+      <stop offset="100%" stop-color="#08162D"/>
+    </linearGradient>
+    <radialGradient id="bpGlow1" cx="0.25" cy="0.22" r="0.55">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bpGlow2" cx="0.82" cy="0.72" r="0.52">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bpLine" x1="295" y1="360" x2="640" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="bpArea" x1="470" y1="240" x2="470" y2="415" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="600" fill="url(#bpBg)"/>
+  <rect width="960" height="600" fill="url(#bpGlow1)"/>
+  <rect width="960" height="600" fill="url(#bpGlow2)"/>
+
+  <!-- Browser Window -->
+  <rect x="64" y="48" width="832" height="504" rx="20" fill="#0B0F26" fill-opacity="0.93" stroke="#A78BFA" stroke-opacity="0.26" stroke-width="1.5"/>
+  <rect x="64" y="48" width="832" height="44" rx="20" fill="#121638"/>
+  <rect x="64" y="72" width="832" height="20" fill="#121638"/>
+  <line x1="64" y1="92" x2="896" y2="92" stroke="#94A3B8" stroke-opacity="0.16"/>
+  <circle cx="94" cy="70" r="6" fill="#F87171" fill-opacity="0.8"/>
+  <circle cx="114" cy="70" r="6" fill="#FBBF24" fill-opacity="0.8"/>
+  <circle cx="134" cy="70" r="6" fill="#34D399" fill-opacity="0.8"/>
+  <rect x="280" y="60" width="400" height="20" rx="10" fill="#090C20" stroke="#A78BFA" stroke-opacity="0.2"/>
+  <text x="480" y="74" text-anchor="middle" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11" letter-spacing="0.3">BrandPulse AI — Concept Dashboard Preview</text>
+
+  <!-- Sidebar -->
+  <rect x="64" y="92" width="186" height="460" fill="#090C20" fill-opacity="0.72"/>
+  <line x1="250" y1="92" x2="250" y2="552" stroke="#94A3B8" stroke-opacity="0.14"/>
+  <rect x="86" y="118" width="32" height="32" rx="9" fill="#8B5CF6" fill-opacity="0.22" stroke="#A78BFA" stroke-opacity="0.55"/>
+  <path d="M93 135L98 135L101 127L105 141L108 135L111 135" stroke="#C4B5FD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="128" y="132" fill="#F1F5F9" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">BrandPulse</text>
+  <text x="128" y="146" fill="#A78BFA" font-family="Inter, sans-serif" font-size="10" font-weight="600">AI Intelligence</text>
+
+  <rect x="84" y="176" width="146" height="34" rx="9" fill="#8B5CF6" fill-opacity="0.18" stroke="#A78BFA" stroke-opacity="0.34"/>
+  <text x="102" y="197" fill="#EDE9FE" font-family="Inter, sans-serif" font-size="12" font-weight="600">Brand Monitoring</text>
+  <text x="102" y="236" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Sentiment Analysis</text>
+  <text x="102" y="272" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">News Monitoring</text>
+  <text x="102" y="308" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">AI Insights</text>
+  <text x="102" y="344" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Auth &amp; Access</text>
+
+  <!-- Main Header -->
+  <text x="278" y="132" fill="#F8FAFC" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="700">Brand Sentiment &amp; Risk Radar</text>
+  <text x="278" y="152" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Track brand mentions, sentiment shifts, news signals &amp; AI summaries</text>
+
+  <!-- Signal Curve Card -->
+  <rect x="278" y="176" width="388" height="252" rx="14" fill="#121638" fill-opacity="0.88" stroke="#8B5CF6" stroke-opacity="0.26"/>
+  <text x="302" y="206" fill="#E2E8F0" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Sentiment Signal Trend (Illustrative)</text>
+  <line x1="302" y1="252" x2="642" y2="252" stroke="#94A3B8" stroke-opacity="0.1" stroke-dasharray="4 4"/>
+  <line x1="302" y1="302" x2="642" y2="302" stroke="#94A3B8" stroke-opacity="0.1" stroke-dasharray="4 4"/>
+  <line x1="302" y1="352" x2="642" y2="352" stroke="#94A3B8" stroke-opacity="0.1" stroke-dasharray="4 4"/>
+  <path d="M302 365C342 350 365 320 400 326C438 332 458 278 498 286C538 294 562 248 642 238V402H302V365Z" fill="url(#bpArea)"/>
+  <path d="M302 365C342 350 365 320 400 326C438 332 458 278 498 286C538 294 562 248 642 238" stroke="url(#bpLine)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="400" cy="326" r="5" fill="#8B5CF6" stroke="#0B0F26" stroke-width="2"/>
+  <circle cx="498" cy="286" r="5" fill="#3B82F6" stroke="#0B0F26" stroke-width="2"/>
+  <circle cx="642" cy="238" r="5.5" fill="#22D3EE" stroke="#0B0F26" stroke-width="2"/>
+
+  <!-- Right Panel: AI Insights Cards -->
+  <rect x="684" y="176" width="184" height="118" rx="14" fill="#121638" fill-opacity="0.88" stroke="#22D3EE" stroke-opacity="0.28"/>
+  <text x="702" y="204" fill="#67E8F9" font-family="Inter, sans-serif" font-size="10" font-weight="600">AI-POWERED INSIGHTS</text>
+  <text x="702" y="232" fill="#E2E8F0" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Emerging Risk</text>
+  <text x="702" y="249" fill="#E2E8F0" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Detection</text>
+  <text x="702" y="274" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10">Automated context summaries</text>
+
+  <rect x="684" y="310" width="184" height="118" rx="14" fill="#121638" fill-opacity="0.88" stroke="#A78BFA" stroke-opacity="0.28"/>
+  <text x="702" y="338" fill="#C4B5FD" font-family="Inter, sans-serif" font-size="10" font-weight="600">NEWS MONITORING</text>
+  <text x="702" y="366" fill="#E2E8F0" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Cross-Channel</text>
+  <text x="702" y="383" fill="#E2E8F0" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Mention Feed</text>
+  <text x="702" y="408" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10">Unified reputation tracking</text>
+
+  <!-- Bottom Feature Strip -->
+  <rect x="278" y="446" width="186" height="82" rx="12" fill="#121638" stroke="#94A3B8" stroke-opacity="0.18"/>
+  <text x="296" y="478" fill="#E2E8F0" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Sentiment Analysis</text>
+  <text x="296" y="500" fill="#64748B" font-family="Inter, sans-serif" font-size="11">Positive / Neutral / Risk</text>
+
+  <rect x="480" y="446" width="186" height="82" rx="12" fill="#121638" stroke="#94A3B8" stroke-opacity="0.18"/>
+  <text x="498" y="478" fill="#E2E8F0" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">User Authentication</text>
+  <text x="498" y="500" fill="#64748B" font-family="Inter, sans-serif" font-size="11">Protected workspace access</text>
+
+  <rect x="682" y="446" width="186" height="82" rx="12" fill="#121638" stroke="#94A3B8" stroke-opacity="0.18"/>
+  <text x="700" y="478" fill="#E2E8F0" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="600">Interactive Dashboard</text>
+  <text x="700" y="500" fill="#64748B" font-family="Inter, sans-serif" font-size="11">Clear visual brand reports</text>
+
+  <text x="868" y="576" text-anchor="end" fill="#64748B" font-family="Inter, sans-serif" font-size="11">Conceptual UI preview — replace with live screenshot in public/projects/</text>
+</svg>

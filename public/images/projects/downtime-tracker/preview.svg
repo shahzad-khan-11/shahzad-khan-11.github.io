@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="dtBg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07081C"/>
+      <stop offset="55%" stop-color="#111030"/>
+      <stop offset="100%" stop-color="#0A142D"/>
+    </linearGradient>
+    <radialGradient id="dtG1" cx="0.22" cy="0.22" r="0.5">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="dtG2" cx="0.82" cy="0.8" r="0.48">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#dtBg)"/>
+  <rect width="1200" height="750" fill="url(#dtG1)"/>
+  <rect width="1200" height="750" fill="url(#dtG2)"/>
+
+  <rect x="64" y="48" width="1072" height="654" rx="28" fill="#0B0F26" fill-opacity="0.88" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="110" y="114" fill="#F8FAFC" font-family="Space Grotesk, sans-serif" font-size="28" font-weight="700">Public Service Downtime &amp; Impact Tracker</text>
+  <rect x="890" y="88" width="194" height="36" rx="18" fill="#D4B47B" fill-opacity="0.18" stroke="#D4B47B" stroke-opacity="0.45"/>
+  <text x="987" y="111" text-anchor="middle" fill="#F3E5C8" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">IN DEVELOPMENT</text>
+  <text x="110" y="146" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="14">Illustrative preview • Electricity outage &amp; water availability tracking</text>
+
+  <rect x="110" y="188" width="468" height="222" rx="22" fill="#121638" stroke="#8B5CF6" stroke-opacity="0.32"/>
+  <text x="142" y="232" fill="#C4B5FD" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" letter-spacing="0.8">UTILITY STREAM 01</text>
+  <text x="142" y="272" fill="#F8FAFC" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="700">Electricity Outage Reporting</text>
+  <text x="142" y="308" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="14">Structured incident submissions with</text>
+  <text x="142" y="330" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="14">zone-level downtime logs</text>
+  <rect x="142" y="356" width="150" height="28" rx="14" fill="#8B5CF6" fill-opacity="0.22"/>
+  <text x="217" y="375" text-anchor="middle" fill="#DDD6FE" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600">Power Monitoring</text>
+
+  <rect x="618" y="188" width="468" height="222" rx="22" fill="#121638" stroke="#22D3EE" stroke-opacity="0.3"/>
+  <text x="650" y="232" fill="#67E8F9" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" letter-spacing="0.8">UTILITY STREAM 02</text>
+  <text x="650" y="272" fill="#F8FAFC" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="700">Water Service Tracking</text>
+  <text x="650" y="308" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="14">Track local water supply schedules</text>
+  <text x="650" y="330" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="14">and service disruption updates</text>
+  <rect x="650" y="356" width="150" height="28" rx="14" fill="#22D3EE" fill-opacity="0.2"/>
+  <text x="725" y="375" text-anchor="middle" fill="#A5F3FC" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600">Water Supply</text>
+
+  <rect x="110" y="440" width="976" height="218" rx="22" fill="#121638" stroke="#FFFFFF" stroke-opacity="0.09"/>
+  <text x="142" y="484" fill="#F8FAFC" font-family="Space Grotesk, sans-serif" font-size="19" font-weight="700">Planned System Architecture</text>
+  <line x1="110" y1="504" x2="1086" y2="504" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="142" y="532" width="286" height="94" rx="16" fill="#0B0F26" stroke="#6366F1" stroke-opacity="0.28"/>
+  <text x="166" y="570" fill="#F8FAFC" font-family="Space Grotesk, sans-serif" font-size="17" font-weight="700">Service Availability</text>
+  <text x="166" y="598" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Status visibility across utilities</text>
+
+  <rect x="455" y="532" width="286" height="94" rx="16" fill="#0B0F26" stroke="#8B5CF6" stroke-opacity="0.28"/>
+  <text x="479" y="570" fill="#F8FAFC" font-family="Space Grotesk, sans-serif" font-size="17" font-weight="700">Admin Management</text>
+  <text x="479" y="598" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Review &amp; update reported logs</text>
+
+  <rect x="768" y="532" width="286" height="94" rx="16" fill="#0B0F26" stroke="#22D3EE" stroke-opacity="0.28"/>
+  <text x="792" y="570" fill="#F8FAFC" font-family="Space Grotesk, sans-serif" font-size="17" font-weight="700">Outage History</text>
+  <text x="792" y="598" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="13">MySQL historical record archive</text>
+</svg>

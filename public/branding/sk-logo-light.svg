@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="skLuxLightS" x1="14" y1="12" x2="106" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="skLuxLightI" x1="16" y1="18" x2="104" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="65%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <path d="M55 20H32L14 38L44 68L30 82H14L8 92H38L58 72L28 42L38 32H55L62 20H55Z" fill="url(#skLuxLightS)"/>
+  <path d="M28 42L58 72L52 78L22 48L28 42Z" fill="url(#skLuxLightI)"/>
+  <path d="M66 20L76 14V100L66 106V20Z" fill="url(#skLuxLightS)"/>
+  <path d="M76 58L108 22H94L76 42.5V58Z" fill="url(#skLuxLightS)"/>
+  <path d="M76 60L109 98H94L76 77V60Z" fill="url(#skLuxLightI)"/>
+  <path d="M54 57L64 47V61L54 71V57Z" fill="url(#skLuxLightI)" fill-opacity="0.9"/>
+</svg>

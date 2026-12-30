@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shahzad Khan | Aspiring Software Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Shahzad Khan, a BCA undergraduate at Amity University, Patna building web applications, exploring AI, and turning everyday problems into practical software."
+    />
+    <meta name="author" content="Shahzad Khan" />
+    <meta name="theme-color" content="#030508" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Shahzad Khan | Aspiring Software Developer" />
+    <meta
+      property="og:description"
+      content="BCA undergraduate at Amity University, Patna building practical web and AI-powered applications."
+    />
+    <meta property="og:image" content="/branding/sk-logo.svg" />
+
+    <link rel="icon" type="image/svg+xml" href="/branding/favicon.svg" />
+    <link rel="apple-touch-icon" href="/branding/sk-logo-dark.svg" />
+    <link rel="preload" as="image" href="/images/profile.png" fetchpriority="high" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('sk-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          var root = document.documentElement;
+          root.classList.remove('light', 'dark');
+          root.classList.add(theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#030508' : '#F7F9FC');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F7F9FC] text-[#0F172A] antialiased dark:bg-[#030508] dark:text-[#F8FAFC] selection:bg-[#6366F1]/25 selection:text-[#6366F1] dark:selection:text-[#38BDF8]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

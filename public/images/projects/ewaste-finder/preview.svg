@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="ewBg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050B1B"/>
+      <stop offset="55%" stop-color="#091B2C"/>
+      <stop offset="100%" stop-color="#0A1432"/>
+    </linearGradient>
+    <radialGradient id="ewG1" cx="0.7" cy="0.4" r="0.52">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ewMap" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#94A3B8" stroke-opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="750" fill="url(#ewBg)"/>
+  <rect width="1200" height="750" fill="url(#ewMap)"/>
+  <rect width="1200" height="750" fill="url(#ewG1)"/>
+
+  <!-- Left Search Panel -->
+  <rect x="48" y="48" width="388" height="654" rx="26" fill="#0B162C" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="80" y="106" fill="#F8FAFC" font-family="Space Grotesk, sans-serif" font-size="25" font-weight="700">E-Waste Finder</text>
+  <text x="80" y="132" fill="#67E8F9" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600">ILLUSTRATIVE PREVIEW • MAPS API</text>
+
+  <rect x="80" y="164" width="324" height="50" rx="14" fill="#061024" stroke="#22D3EE" stroke-opacity="0.35"/>
+  <text x="104" y="195" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="14">Search area or city...</text>
+
+  <rect x="80" y="246" width="324" height="122" rx="18" fill="#0F203D" stroke="#22D3EE" stroke-opacity="0.28"/>
+  <text x="104" y="282" fill="#F8FAFC" font-family="Space Grotesk, sans-serif" font-size="17" font-weight="700">Location-Based Search</text>
+  <text x="104" y="310" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Discover nearby recycling</text>
+  <text x="104" y="330" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="13">points with map integration</text>
+
+  <rect x="80" y="388" width="324" height="122" rx="18" fill="#0F203D" stroke="#6366F1" stroke-opacity="0.28"/>
+  <text x="104" y="424" fill="#F8FAFC" font-family="Space Grotesk, sans-serif" font-size="17" font-weight="700">Center Information</text>
+  <text x="104" y="452" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Drop-off details stored and</text>
+  <text x="104" y="472" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="13">queried cleanly via MySQL</text>
+
+  <rect x="80" y="530" width="324" height="122" rx="18" fill="#0F203D" stroke="#8B5CF6" stroke-opacity="0.28"/>
+  <text x="104" y="566" fill="#F8FAFC" font-family="Space Grotesk, sans-serif" font-size="17" font-weight="700">Disposal Assistance</text>
+  <text x="104" y="594" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="13">Guidance for responsible</text>
+  <text x="104" y="614" fill="#A8B3CF" font-family="Plus Jakarta Sans, sans-serif" font-size="13">electronic waste recycling</text>
+
+  <!-- Abstract Map Vectors & Pins -->
+  <path d="M510 560C620 460 720 480 830 350C910 250 1010 260 1120 180" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="4" stroke-dasharray="10 10" fill="none"/>
+  <path d="M540 220C670 300 770 290 900 410C980 485 1040 520 1130 560" stroke="#6366F1" stroke-opacity="0.38" stroke-width="3" fill="none"/>
+
+  <!-- Pins -->
+  <circle cx="628" cy="482" r="42" fill="#22D3EE" fill-opacity="0.14"/>
+  <circle cx="628" cy="482" r="14" fill="#22D3EE" stroke="#050B1B" stroke-width="4"/>
+
+  <circle cx="830" cy="350" r="56" fill="#6366F1" fill-opacity="0.18"/>
+  <circle cx="830" cy="350" r="16" fill="#818CF8" stroke="#050B1B" stroke-width="4"/>
+
+  <circle cx="998" cy="242" r="40" fill="#22D3EE" fill-opacity="0.14"/>
+  <circle cx="998" cy="242" r="13" fill="#22D3EE" stroke="#050B1B" stroke-width="4"/>
+
+  <circle cx="912" cy="462" r="36" fill="#8B5CF6" fill-opacity="0.16"/>
+  <circle cx="912" cy="462" r="12" fill="#A78BFA" stroke="#050B1B" stroke-width="4"/>
+</svg>
